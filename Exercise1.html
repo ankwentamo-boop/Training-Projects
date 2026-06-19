@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex boxes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    .banner {
+        padding: 10px;
+        background-color: #333;
+        position: sticky;
+        z-index: 1000;
+        top: 0;
+    }
+
+    .banner ul {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+    }
+
+    .banner a {
+        text-decoration: none;
+        font-size: large;
+        color: white;
+    }
+
+    .banner a:hover {
+        background-color: #aa9b9b;
+        padding: 10px;
+    }
+
+    .logo {
+        border: 1px solid black;
+        height: 30px;
+        width: 30px;
+        border-radius: 50%;
+        background-image: url('./image folder/3d\ Golden\ Globe\ With\ Laurel\ Wreath\ For\ Peace\,\ Golden\ Earth\,\ Laurel\ Wreath\,\ Peace\ PNG\ Transparent\ Image\ and\ Clipart\ for\ Free\ Download.jpg');
+        background-position: center;
+        background-size: cover;
+    }
+
+    #form-one {
+        margin-left: 590px;
+    }
+
+    #form-one input {
+        height: 30px;
+        border-radius: 10px;
+        border: 1px solid #333;
+        /* position: fixed; */
+    }
+
+    button {
+        border-radius: 10px;
+        height: 30px;
+        cursor: pointer;
+        border: 1px solid #333;
+        background-color: #989090;
+    }
+
+    button:hover {
+        background-color: blue;
+    }
+
+    .mother-container {
+        height: 600px;
+        width: 100%;
+    }
+
+    .container-one {
+        height: 250px;
+        width: 100%;
+        background-color: rgb(137, 227, 64);
+    }
+
+    .container-two {
+        width: 100%;
+        height: 250px;
+    }
+
+    .carrier {
+        width: 100%;
+        display: flex;
+        gap: 100px;
+        padding: 50px;
+    }
+
+    .container-one-content {
+        height: 200px;
+        width: 300px;
+        background-color: #d3cccc;
+        margin-left: 20px;
+    }
+
+    img {
+        height: 250px;
+        width: 100px;
+    }
+    .previous{
+        display:absolute;
+        top: 400px;
+        left:200px;
+        
+    }
+</style>
+
+<body>
+    <nav class="banner">
+        <ul>
+            <div class="logo"></div>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Product</a></li>
+            <li><a href="">Services</a></li>
+            <form action="" id="form-one">
+                <input type="text" placeholder="search here" required> <button>search</button>
+            </form>
+        </ul>
+    </nav>
+    <div class="mother-container">
+        <div class="container-one">
+            <div id="carouselExampleIndicators" class="carousel slide">
+                <div class="carousel-indicators bg-secondary">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./image folder/3d Golden Globe With Laurel Wreath For Peace, Golden Earth, Laurel Wreath, Peace PNG Transparent Image and Clipart for Free Download.jpg"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="..." class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="..." class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev position-absolute top-50" type="button"  data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next position-absolute top-50"  type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="container-two">
+            <h1 style="margin-left: 440px;">Superior Collaboration</h1>
+            <div class="carrier">
+                <div class="container-one-content"></div>
+                <div class="container-one-content"></div>
+                <div class="container-one-content"></div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

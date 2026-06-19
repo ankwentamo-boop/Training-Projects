@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .calculator {
+        display: flex;
+        flex-direction: column;
+        width: 400px;
+        gap: 2px;
+        justify-content: center;
+    }
+
+    select {
+        width: 40px;
+        height: 30px;
+        display: flex;
+        align-self: center;
+
+    }
+
+    input {
+        border: 2px solid black;
+        height: 40px;
+        background-color: azure;
+        border-radius: 5px;
+    }
+</style>
+
+<body>
+    <!-- <h1>Basic Calculator</h1>
+    <div class="calculator">
+        <input type="number" id="num1">
+        <select name="" id="operator">
+            <option value="">+</option>
+            <option value="">-</option>
+            <option value="">*</option>
+            <option value="">/</option>
+        </select>
+        <input type="number" id="num2">
+        <input type="button" value="RESULT" onclick="calculate()">
+        <h3 id="result">result</h3>
+    </div> -->
+    <script>
+
+        // function calculate() {
+        //     let firstnum = parseFloat(document.getElementById('num1').value);
+        //     let secondnum = parseFloat(document.getElementById('num2').value);
+        //     let operator = document.getElementById('operator');
+        //     let result = document.getElementById('result');
+        //     console.log(operator)
+        //     let sum;
+        //     switch (operator) {
+        //         case "-":
+        //             sum = firstnum - secondnum;
+        //             document.getElementById('result').innerHTML = "the result is" + sum;
+        //             break;
+        //         case "+":
+        //             sum = firstnum + secondnum;
+        //             document.getElementById('result').innerHTML = "the result is" + sum;
+        //             break;
+        //         case "/":
+        //             sum = firstnum / secondnum;
+        //             document.getElementById('result').innerHTML = "the result is" + sum;
+        //             break;
+        //         case "*":
+        //             sum = firstnum * secondnum;
+        //             document.getElementById('result').innerHTML = "the result is" + sum;
+        //             break;
+        //         default:
+        //             document.write("invalid input");
+        //     }
+        // }
+        // Program to determine student's grade using switch case
+
+        // let mark = parseInt(prompt("Enter the student's mark:"));
+        // let grade;
+
+        // // Determine grade range
+        // switch (true) {
+        //     case (mark >= 80 && mark <= 100):
+        //         grade = "A";
+        //         break;
+
+        //     case (mark >= 70 && mark < 80):
+        //         grade = "B";
+        //         break;
+
+        //     case (mark >= 60 && mark < 70):
+        //         grade = "C";
+        //         break;
+
+        //     case (mark >= 50 && mark < 60):
+        //         grade = "D";
+        //         break;
+
+        //     case (mark >= 0 && mark < 50):
+        //         grade = "F";
+        //         break;
+
+        //     default:
+        //         grade = "Invalid mark entered";
+        // }
+
+        // // Display result
+        // document.write("Student Grade: " + grade);
+
+
+
+
+
+
+
+
+
+
+        // let day=parseInt(prompt("enter a day between 1-7"));
+        // switch (day){
+        //     case 1:
+        //      document.write("monday");
+        //      break;
+        //     case 2:
+        //      document.write("Tuesday");
+        //      break;
+        //     case 3:
+        //      document.write("Wednesday");
+        //      break;
+        //     case 4:
+        //      document.write("Thursday");
+        //      break;
+        //     case 5:
+        //      document.write("Friday");
+        //      break;
+        //     case 6:
+        //      document.write("Saturday");
+        //      break;
+        //     case 7:
+        //      document.write("Sunday");
+        //      break;
+        //      default:
+        //         document.write("Invalid input");
+        // }
+
+
+
+        // calculating area of rectangle and circle
+
+        alert("this is an alert box");
+        function calculate() {
+            let length = parseFloat(prompt("enter your Length"));
+            let width = parseFloat(prompt("enter Your width"));
+            let area;
+            area = length * width;
+            document.write("Area is" + area);
+        }
+
+
+
+
+
+
+        
+        const maths = parseFloat(prompt("Enter your mark of maths"));
+        const Physics = parseFloat(prompt("Enter your mark of Physics"));
+        const chemistry = parseFloat(prompt("Enter your mark of Chemistry"));
+        const Comp_sc = parseFloat(prompt("Enter your mark of Comp_sc"));
+        const F_maths = parseFloat(prompt("Enter your mark of F_maths"));
+        let total_marks;
+        let average;
+        total_marks = maths + Physics + chemistry + Comp_sc + F_maths;
+        document.write("Total Mark is " + total_marks +"<br>");
+        average = ((total_marks / 500) * 20).toFixed(2);
+        document.write("average is " + average +"<br>");
+        if (average >= 10 && average <= 12) {
+            document.write("you've passed with c" +"<br>");
+        }
+        else if (average > 12 && average <= 14) {
+            document.write("you've passed with B" +"<br>");
+        }
+        else if (average > 14 && average <= 17) {
+            document.write("You've passed with B+" +"<br>");
+        }
+        else if (average > 17 && average <= 19) {
+            document.write("You've passed with A" +"<br>");
+        }
+        else if (average > 19) {
+            document.write("you've passed with A*" +"<br>");
+        }
+        else {
+            document.write("Failed" +"<br>");
+        }
+
+        const person = {
+            name: "Albert",
+            matricule: 34,
+            departement: "Physics",
+            level: "Ordinary",
+            Email:"ankwentamo@gmail.com",
+            present: function () {
+                document.write(" my name is " + this.name + "<br>" + " My matricule is " + this.matricule + "<br>" + " i am in the " + this.departement + "<br>" + " and level " + this.level + "<br>" + " My Email is " +this.Email);
+            }
+        }
+        document.write( person.name + "<br>");
+        person.present();
+
+        // let text = " ";
+        // for (let x in person) {
+        //     text +=person[x] +" ";
+        // }
+        // document.write(text);
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

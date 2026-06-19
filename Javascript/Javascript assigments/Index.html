@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        alert("Exercises on if else statements");
+        // let num = parseFloat(prompt("enter number"));
+        // if (num < 0) {
+        //     document.write("Number is negative" + "<br>");
+        // }
+        // else if (num > 0) {
+        //     document.write("Number is positive" + "<br>");
+        // }
+        // else {
+        //     document.write("Number is zero" + "<br>");
+        // }
+        // let num1 = parseFloat(prompt("enter figure"));
+        // if (num1 % 2 == 0) {
+        //     document.write("Number is even" + "<br>");
+        // }
+        // else {
+        //     document.write("Number is odd" + "<br>");
+        // }
+
+
+        // let age = parseInt(prompt("enter your age"));
+        // if (age >= 18) {
+        //     document.write("You are eligible to vote" + "<br>");
+        // }
+        // else {
+        //     document.write("You are not eligible to vote" + "<br>");
+        // }
+
+        // let num3 = parseInt(prompt("enter first number"));
+        // let num4 = parseInt(prompt("enter second number"));
+        // if (num3 > num4) {
+        //     document.write("First number is greater than second number" + "<br>");
+        // }
+        // else if (num3 < num4) {
+        //     document.write("Second number is greater than first number" + "<br>");
+        // }
+        // else {
+        //     document.write(" numbers are equal" + "<br>");
+        // }
+
+        // let score = parseInt(prompt("enter your score"));
+        // if (score >= 80) {
+        //     document.write("A Grade" + "<br>");
+        // }
+        // else if (score >= 60) {
+        //     document.write("B Grade" + "<br>");
+        // }
+        // else if (score >= 50) {
+        //     document.write("C Grade" + "<br>");
+        // }
+        // else {
+        //     document.write("Failed" + "<br>");
+        // }
+
+
+        // let password = parseFloat(prompt("enter your password"));
+        // if (password == 123456789) {
+        //     document.write("Password is Corrects");
+        // }
+        // while(password !=123456789) {
+        //     document.write("Password is Incorrect Retry");
+        // }
+
+        const correctPassword = "secret123";
+        let attempts = 0;
+        let userGuess = "";
+        let isBlocked = false;
+        while (userGuess !== correctPassword) {
+            if (attempts >= 3) {
+                isBlocked = true;
+                break;
+            }
+            userGuess = prompt(`Enter password (Attempt ${attempts + 1} of 3):`);
+            attempts++;
+        }
+        if (isBlocked) {
+            alert("Account blocked! Too many failed attempts.");
+        } else {
+            alert("Access granted!");
+        }
+
+
+        // let num6 = parseInt(prompt("enter a number"));
+        // if (num6 >= 10 && num6 <= 20) {
+        //     document.write("Number is between 10 and 20")
+        // }
+        // else {
+        //     document.write("Number is not between 10 and 20")
+        // }
+
+        // let Username = prompt("enter your username");
+        // let Password = parseInt(prompt("enter your password"));
+        // if (Username == "admin" && Password == 123456789) {
+        //     document.write("Login successful");
+        // }
+        // else {
+        //     document.write("Invalid username or password");
+        // }
+
+        // let year = parseInt(prompt("enter a year"));
+        // if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
+        //     document.write(year + " is a leap year");
+        // }
+        // else {
+        //     document.write(year + " is not a leap year");
+        // }
+
+        // let num7 = parseInt(prompt("enter a number"));
+        // if (num7 > 100) {
+        //     document.write("Number is greater than 100");
+        // }
+        // else if (num7 < 100) {
+        //     document.write("Number is less than 100");
+        // }
+        // else {
+        //     document.write("Number is equal to 100");
+        // }
+
+        // let num8 = parseInt(prompt("enter a number"));
+        // if (num8 % 3 == 0 && num8 % 5 == 0) {
+        //     document.write("Number is both divisible by 3 and 5");
+        // }
+        // else if (num8 % 3 == 0 && num8 % 5 != 0) {
+        //     document.write("Number is divisible by 3 but not divisible by 5");
+        // }
+        // else if (num8 % 3 != 0 && num8 % 5 == 0) {
+        //     document.write("Number is NOT divisible by 3 but divisible by 5");
+        // }
+        // else {
+        //     document.write("Number is neither divisible by 3 nor 5")
+        // }
+
+        // let mark = parseInt(prompt("Enter Your Mark"));
+        // if (mark >= 50) {
+        //     document.write("Passed");
+        // }
+        // else {
+        //     document.write("Failed");
+        // }
+
+        // let age = parseInt(prompt("Enter Your Age"));
+        // if (age <= 0) {
+        //     document.write("Enter a valid Age");
+        // }
+        // else if (age < 13) {
+        //     document.write("Child");
+        // }
+        // else if (age >= 13 && age <= 19) {
+        //     document.write("Teenager");
+        // }
+        // else {
+        //     document.write("Adult");
+        // }
+
+
+    </script>
+</body>
+
+</html>
